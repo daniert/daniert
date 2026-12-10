@@ -1,6 +1,6 @@
 # ¡Hola!
 
-Programo para descubrir cómo hacer mejores productos. Da igual que sea una calculadora, un juego o una extensión: cada proyecto es un experimento sobre qué hace que algo sea útil y agradable de usar.
+Construyo para descubrir cómo mejorar. Da igual que sea una calculadora, un juego o una extensión: cada proyecto es un experimento sobre qué hace que algo sea útil y agradable de usar.
 
 ## 🛠️ Proyectos
 
